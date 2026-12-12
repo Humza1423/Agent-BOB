@@ -355,7 +355,6 @@ def upload_audio_2():
 
 if __name__ == '__main__':
     with app.app_context():
-        num_deleted = Accounts.query.delete()
-        db.session.commit()
-        print(f"Deleted {num_deleted} record(s) from the Accounts table.")
+        # Development bootstrap only. Existing tables and rows must survive restarts.
+        db.create_all()
     app.run(host="0.0.0.0", port=5001, debug=True)

@@ -73,7 +73,7 @@ GCP_API_KEY=
 The app uses Expo, React Native and TypeScript. Its package scripts include `npm start`, `npm run android`, `npm run ios` and `npm run web`.
 
 Before launching:
-- Use a fresh local database. The current backend startup deletes existing account rows.
+- Use a fresh local database for development. Running `python app.py` creates missing tables and preserves existing rows. Schema changes still require migrations.
 - Replace hard-coded mobile backend URLs with your development endpoint.
 - Review the fixed call destination and use only an explicitly authorized test recipient.
 - Check provider SDK compatibility against the pinned packages.
